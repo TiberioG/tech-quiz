@@ -48,11 +48,11 @@ const rounds = [
     choices: [
       ["TDD", "Test-Driven Development", null],
       ["BDD", "Behavior-Driven Development", null],
-      ["ZDD", "Zero-Doubt Development", null],
+      ["RDD", "Résumé-Driven Development", null],
       ["DDD", "Domain-Driven Design", null]
     ],
-    odd: "ZDD",
-    why: "We made up ZDD. The other three are established approaches to developing software."
+    odd: "RDD",
+    why: 'Résumé-Driven Development is an unorthodox way to pick your tech stack. You choose what looks good on your CV. <a href="https://arxiv.org/abs/2101.12703" target="_blank" rel="noopener">Read the study on arXiv</a>.'
   }
 ];
 

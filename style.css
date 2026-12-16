@@ -60,7 +60,7 @@ em{color:var(--lilac);font-style:normal}
 .primary:hover:not(:disabled),#close:hover{background:#bfffe9;color:#111829}
 dialog{background:var(--bg);border:1px solid var(--line);border-radius:14px;width:min(540px,94vw);color:var(--text);padding:24px}
 dialog::backdrop{background:#090a14cb}
-dialog small a{color:var(--mint)}
+#result a,dialog a{color:var(--mint)}
 li{margin:10px 0}li::marker,h2{color:var(--mint)}
 #close{float:right}
 .confetti{position:fixed;top:0;width:9px;height:16px;pointer-events:none;z-index:10}
