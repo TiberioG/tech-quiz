@@ -25,7 +25,7 @@ const rounds = [
     why: "Linear tracks projects and issues. The other four represent AI model families or their creators."
   },
   {
-    choices: [["llamaindex-color", "LlamaIndex"], ["ollama", "Ollama"], ["langchain-classic", "LangChain"], ["langgraph", "LangGraph"]],
+    choices: [["llamaindex-color", "LlamaIndex"], ["ollama", "Ollama"], ["langchain-classic", "LangChain"], ["langgraph", "LangGraph", "langgraph-classic.svg"]],
     odd: "ollama",
     why: "Ollama runs and serves models. The other three are frameworks for building AI applications or agents."
   },
