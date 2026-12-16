@@ -30,9 +30,9 @@ const rounds = [
     why: "Ollama runs and serves models. The other three are frameworks for building AI applications or agents."
   },
   {
-    choices: [["react", "React"], ["svelte", "Svelte"], ["angular", "Angular"], ["nextjs", "Next.js"], ["nestjs", "NestJS"]],
-    odd: "nestjs",
-    why: "NestJS is a server-side framework. The other four let you build web user interfaces."
+    choices: [["react", "React"], ["svelte", "Svelte"], ["angular", "Angular"], ["nextjs", "Next.js"], ["django", "Django"]],
+    odd: "django",
+    why: "Django is a server-side Python web framework. The other four let you build web interfaces with JavaScript."
   },
   {
     choices: [["c", "C"], ["haskell", "Haskell"], ["clojure", "Clojure"], ["fsharp", "F#"]],
