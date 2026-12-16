@@ -82,6 +82,8 @@ li{margin:10px 0}li::marker,h2{color:var(--mint)}
 .face img{width:min(12vw,18vh);height:min(12vw,18vh)}
 .reverse img{width:min(7vw,10vh);height:min(7vw,10vh)}
 .reverse b{max-width:100%;line-height:1.2}
+.acronym{font-size:clamp(2rem,5vw,4.5rem);font-weight:bold;line-height:1;color:var(--accent)}
+.reverse .acronym{font-size:clamp(1.4rem,3vw,2.6rem)}
 .nextjs img{filter:drop-shadow(0 0 3px #cfd6ff)}
 @media(min-width:851px){
   #deck.five{grid-template-columns:repeat(5,minmax(0,1fr))}

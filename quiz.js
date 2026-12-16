@@ -45,9 +45,14 @@ const rounds = [
     why: "Unleash is a platform for managing feature flags and rolling out features. InfoQ, Thoughtworks and Martin Fowler are sources of software architecture guidance."
   },
   {
-    choices: [["loki", "Loki"], ["grafana", "Grafana"], ["mimir", "Mimir"], ["tempo", "Tempo"]],
-    odd: "grafana",
-    why: "Grafana visualizes the data. Loki stores logs, Mimir stores metrics and Tempo stores traces."
+    choices: [
+      ["TDD", "Test-Driven Development", null],
+      ["BDD", "Behavior-Driven Development", null],
+      ["ZDD", "Zero-Doubt Development", null],
+      ["DDD", "Domain-Driven Design", null]
+    ],
+    odd: "ZDD",
+    why: "We made up ZDD. The other three are established approaches to developing software."
   }
 ];
 
@@ -82,10 +87,11 @@ function render() {
   choices.forEach(([key, name, logo = key + ".svg"], i) => {
     const tile = document.createElement("button");
     tile.className = "tile " + key;
-    tile.setAttribute("aria-label", letters[i] + ". " + name);
-    const image = '<img src="logos/' + logo + '" alt="" draggable="false">';
-    tile.innerHTML = '<span class="face front">' + image + '</span>' +
-      '<span class="face reverse">' + image + '<b>' + name + '</b></span>' +
+    const mark = logo === null
+      ? '<span class="acronym">' + key + '</span>'
+      : '<img src="logos/' + logo + '" alt="" draggable="false">';
+    tile.innerHTML = '<span class="face front">' + mark + '</span>' +
+      '<span class="face reverse">' + mark + '<b>' + name + '</b></span>' +
       '<span class="letter">' + letters[i] + '</span>';
     tile.onclick = () => choose(i);
     deck.append(tile);
@@ -102,6 +108,9 @@ function updateTiles() {
   const answer = choices.findIndex(([key]) => key === odd);
   const open = Boolean(revealed[index]);
   Array.from(deck.children).forEach((tile, i) => {
+    const [key, name, logo] = choices[i];
+    const label = logo === null ? (open ? key + ", " + name : key) : name;
+    tile.setAttribute("aria-label", letters[i] + ". " + label);
     tile.disabled = open;
     tile.classList.toggle("picked", picks[index] === i);
     tile.classList.toggle("winner", open && i === answer);
