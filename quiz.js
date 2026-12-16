@@ -35,9 +35,9 @@ const rounds = [
     why: "Django is a server-side Python web framework. The other four let you build web interfaces with JavaScript."
   },
   {
-    choices: [["c", "C"], ["haskell", "Haskell"], ["clojure", "Clojure"], ["fsharp", "F#"]],
-    odd: "c",
-    why: "C is primarily procedural. Haskell, Clojure and F# put functional programming at the center of their design."
+    choices: [["go", "Go"], ["haskell", "Haskell"], ["clojure", "Clojure"], ["fsharp", "F#", "fsharp-classic.png"]],
+    odd: "go",
+    why: "Go is primarily imperative. Haskell, Clojure and F# emphasize functional programming."
   },
   {
     choices: [["nats-icon", "NATS"], ["rabbitmq-icon", "RabbitMQ"], ["consul", "Consul"], ["kafka-icon", "Apache Kafka"]],
@@ -79,11 +79,11 @@ function render() {
   get("#review").hidden = true;
   deck.innerHTML = "";
   deck.classList.toggle("five", choices.length === 5);
-  choices.forEach(([key, name], i) => {
+  choices.forEach(([key, name, logo = key + ".svg"], i) => {
     const tile = document.createElement("button");
     tile.className = "tile " + key;
     tile.setAttribute("aria-label", letters[i] + ". " + name);
-    const image = '<img src="logos/' + key + '.svg" alt="" draggable="false">';
+    const image = '<img src="logos/' + logo + '" alt="" draggable="false">';
     tile.innerHTML = '<span class="face front">' + image + '</span>' +
       '<span class="face reverse">' + image + '<b>' + name + '</b></span>' +
       '<span class="letter">' + letters[i] + '</span>';
