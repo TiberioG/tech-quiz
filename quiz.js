@@ -161,15 +161,17 @@ function advance() {
     render();
   } else {
     finished = true;
-    const score = rounds.filter((round, i) => round.choices[picks[i]]?.[0] === round.odd).length;
+    const right = rounds.filter((round, i) => round.choices[picks[i]]?.[0] === round.odd).length;
+    const answered = picks.filter(Number.isInteger).length;
+    const wrong = answered - right;
+    const skipped = rounds.length - answered;
     celebrate();
     get("#review").hidden = false;
     get("#prompt").hidden = false;
     get("#stage").textContent = "Done";
     get("#round").textContent = "Quiz complete";
     get("h1").innerHTML = 'That’s a <em>wrap!</em>';
-    const votes = picks.filter(Number.isInteger).length;
-    get("#prompt").textContent = votes ? "Team score · " + score + " / " + votes + " answered" : "How many did you get?";
+    get("#prompt").textContent = right + " right · " + wrong + " wrong · " + skipped + " skipped";
     deck.innerHTML = "";
     get("#result").textContent = "";
     get("#controls").innerHTML = '<button id="back">Previous</button><button class="primary" id="again">Play again</button>';

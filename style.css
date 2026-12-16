@@ -51,8 +51,11 @@ em{color:var(--lilac);font-style:normal}
 .picked .front,.tile:hover:not(:disabled) .front{border:2px solid var(--accent)}
 .tile:disabled{cursor:default}
 .winner .reverse{border:2px solid var(--mint);background:#193e39;color:var(--mint)}
-.picked.open:not(.winner) .reverse{border-color:#ff899d}
+.picked.open:not(.winner) .reverse{border:5px solid #ff536a;background:#482733}
 .bottom{padding-top:22px;gap:24px;border-top:1px solid var(--line)}
+.signature{padding:0 4.2% 12px;text-align:right;font-size:.82rem}
+.signature a{display:inline-flex;align-items:center;gap:8px;color:var(--dim);text-decoration:none}
+.signature a:hover,.signature a:focus-visible{color:var(--text);text-decoration:underline}
 #result{color:var(--dim);font-size:clamp(1rem,1.27vw,1.24rem)}
 #result strong{color:var(--mint)}
 #controls{gap:14px;white-space:nowrap;margin-left:auto}
