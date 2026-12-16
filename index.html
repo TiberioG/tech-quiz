@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odd One Out · Logo Quiz</title>
+<link rel="stylesheet" href="style.css">
+<script src="quiz.js" defer></script>
+</head>
+<body>
+<div class="terminal">
+<header>
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+<button id="home" aria-label="Restart quiz" title="Restart quiz"><span class="nf">&#xf120;</span> logo-quiz <span class="shell">— zsh</span></button>
+<nav><button id="review" hidden><span class="nf">&#xf0ae;</span> Answers</button><button id="full">Full screen</button></nav>
+</header>
+<main>
+<div class="status">
+<div class="segments"><span><i class="nf">&#xf07c;</i> ~/logos</span><span><i class="nf">&#xe0a0;</i> main</span><span id="stage"></span></div>
+<div id="round"></div>
+</div>
+<h1></h1>
+<p id="prompt" hidden></p>
+<div id="deck"></div>
+<div class="bottom">
+<div id="result" aria-live="polite"></div>
+<div id="controls"></div>
+</div>
+</main>
+</div>
+<dialog><button id="close">Close</button><h2>Answers</h2><ol></ol></dialog>
+</body></html>
