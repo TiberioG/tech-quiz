@@ -40,9 +40,9 @@ const rounds = [
     why: "Go is primarily imperative. Haskell, Clojure and F# emphasize functional programming."
   },
   {
-    choices: [["nats-icon", "NATS"], ["rabbitmq-icon", "RabbitMQ"], ["consul", "Consul"], ["kafka-icon", "Apache Kafka"]],
-    odd: "consul",
-    why: "Consul helps services discover and connect to each other. The other three carry application messages or event streams."
+    choices: [["infoq", "InfoQ"], ["thoughtworks", "Thoughtworks"], ["martin-fowler", "Martin Fowler", "martin-fowler.jpg"], ["ikea", "IKEA"]],
+    odd: "ikea",
+    why: "IKEA sells furniture. InfoQ, Thoughtworks and Martin Fowler publish articles and guidance on software architecture."
   },
   {
     choices: [["loki", "Loki"], ["grafana", "Grafana"], ["mimir", "Mimir"], ["tempo", "Tempo"]],
